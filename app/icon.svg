@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PeoplePicker icon">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#gradient)" />
+  <path
+    d="M32 18a10 10 0 1 0 0 20 10 10 0 0 0 0-20m0 34c-9.941 0-18-3.582-18-8v-3c0-2.761 6.492-5 14.5-5h7c8.008 0 14.5 2.239 14.5 5v3c0 4.418-8.059 8-18 8"
+    fill="#fff"
+    opacity="0.9"
+  />
+</svg>
