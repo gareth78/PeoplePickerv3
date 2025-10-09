@@ -90,3 +90,5 @@ Errors are returned with an `error` field and appropriate HTTP status code when 
 - Add authentication and authorization controls once requirements evolve.
 - Implement pagination or infinite scroll for larger directories.
 - Extend filters beyond simple name matches when more metadata is available.
+- ..
+- 
